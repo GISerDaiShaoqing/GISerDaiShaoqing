@@ -2,7 +2,7 @@
 
 **Health Geography · Earth Observation · Urban Visual Intelligence · GeoAI**
 
-Postdoctoral Researcher at the [School of Resource and Environmental Sciences, Wuhan University](https://sres.whu.edu.cn/), working with [Prof. Peng Jia](http://jszy.whu.edu.cn/jp/zh_CN/index.htm) · Fellow of the International Institute of Spatial Lifecourse Health (ISLE) · Visiting Scholar at [AI 4D City Lab, HKUST (Guangzhou)](http://ai4dcity.com/)
+Postdoctoral Researcher at the [School of Resource and Environmental Sciences, Wuhan University](https://sres.whu.edu.cn/) · Fellow of the International Institute of Spatial Lifecourse Health (ISLE) · Visiting Scholar at [AI 4D City Lab, HKUST (Guangzhou)](http://ai4dcity.com/)
 
 <p align="left">
   <a href="https://gisersqdai.top/mycv/">
@@ -35,15 +35,9 @@ Postdoctoral Researcher at the [School of Resource and Environmental Sciences, W
 
 I am a postdoctoral researcher in geography at **Wuhan University**. My research develops geospatial methods and computational approaches to understand how **places, environments, and environmental processes shape human and ecosystem health**.
 
-I received my **Ph.D. in Geoinformatics** from the [Faculty of Geo-Information Science and Earth Observation (ITC)](https://www.itc.nl/), University of Twente, in 2024, where I worked on obesogenic environmental assessment. Before that, I earned a Master's degree in Ecology from the [Institute of Urban Environment, Chinese Academy of Sciences](http://english.iue.cas.cn/), and a Bachelor's degree in Geographical Science from [Fujian Normal University](http://www.fjnu.edu.cn/english/).
+I received my **Ph.D. in Geoinformatics** from the [Faculty of Geo-Information Science and Earth Observation (ITC)](https://www.itc.nl/), University of Twente, in 2024, where I worked on obesogenic environmental assessment. Before that, I earned a Master's degree in Ecology from the [Institute of Urban Environment, Chinese Academy of Sciences](http://english.iue.cas.cn/) in 2019, and a Bachelor's degree in Geographical Science (National Talents Training Base) from [Fujian Normal University](http://www.fjnu.edu.cn/english/) in 2016.
 
 My training started in **geographical sciences, GIS, and geospatial engineering**, and has steadily moved from urban and health geography toward environmental processes, remote sensing, and carbon cycling. What I care about most is connecting **multi-source geospatial observation with process-based environmental understanding** — and turning that into open, reusable tools.
-
-**Education**
-
-- Ph.D. in Geoinformatics, University of Twente (ITC), the Netherlands — 2024
-- M.Sc. in Ecology, University of Chinese Academy of Sciences — 2019
-- B.Sc. in Geographical Science (National Talents Training Base), Fujian Normal University — 2016
 
 <br clear="right" />
 
