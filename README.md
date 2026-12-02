@@ -1,17 +1,21 @@
-# 👋 Hi, I'm Shaoqing Dai
+# Hi, I'm Shaoqing Dai (戴劭勍)
 
-**Geospatial Scientist · Environmental Health · Remote Sensing · GeoAI**
+**Health Geography · Earth Observation · Urban Visual Intelligence · GeoAI**
 
-I am a researcher working at the intersection of **Geographic Information Science (GIS), spatial data science, remote sensing, environmental change, and human health**.
-
-My research focuses on developing geospatial methods and computational approaches to understand how **places, environments, and environmental processes shape human and ecosystem health**.
+Postdoctoral Researcher at the [School of Resource and Environmental Sciences, Wuhan University](https://sres.whu.edu.cn/), working with [Prof. Peng Jia](http://jszy.whu.edu.cn/jp/zh_CN/index.htm) · Fellow of the International Institute of Spatial Lifecourse Health (ISLE) · Visiting Scholar at [AI 4D City Lab, HKUST (Guangzhou)](http://ai4dcity.com/)
 
 <p align="left">
-  <a href="https://github.com/GISerDaiShaoqing">
-    <img src="https://img.shields.io/badge/GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
   <a href="https://gisersqdai.top/mycv/">
     <img src="https://img.shields.io/badge/Homepage-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  </a>
+  <a href="https://scholar.google.com/citations?user=AQXoB80AAAAJ&hl=en">
+    <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
+  </a>
+  <a href="https://orcid.org/0000-0003-0858-4728">
+    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" />
+  </a>
+  <a href="https://github.com/GISerDaiShaoqing">
+    <img src="https://img.shields.io/badge/GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/shaoqing-dai-2ab7b6182/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -21,128 +25,70 @@ My research focuses on developing geospatial methods and computational approache
   </a>
 </p>
 
----
-
-## 🔬 Research Interests
-
-* 🌍 **Health Geography**
-* 🛰️ **Earth Observation**
-* 🏙️ **Urban Visual Intelligence**
-* 🫀 **Spatial Lifecourse Health**
-* 🌳 **Spatial Statistics**
-* 🤖 **GeoAI**
-* 🗺️ **Spatial-Temporal Big Data**
+📬 [shaoqing.dai@outlook.com](mailto:shaoqing.dai@outlook.com) · [dsq1993qingge@163.com](mailto:dsq1993qingge@163.com)
 
 ---
 
-## 🧑‍🔬 About Me
+## 👤 About Me
 
-<table>
-<tr>
-<td valign="top" width="65%">
+<img align="right" width="32%" src="https://5b0988e595225.cdn.sohucs.com/images/20200114/ed41739e6ccb4576877c4b05895e5ba5.gif" />
 
-I received my **Ph.D. in Earth Observation Science** from the Faculty of Geo-Information Science and Earth Observation (ITC), University of Twente, Netherlands. I earned a Master's and a Bachelor's degree from the Institute of Urban Environment, Chinese Academy of Sciences, University of Chinese Academy of Sciences and School of Geographical Sciences, Fujian Normal University respectively.
+I am a postdoctoral researcher in geography at **Wuhan University**. My research develops geospatial methods and computational approaches to understand how **places, environments, and environmental processes shape human and ecosystem health**.
 
-My earlier training was in **Geographical Sciences, GIS, and geospatial engineering**, and my research has progressively expanded from urban and health geography toward environmental processes, remote sensing, and carbon cycling.
+I received my **Ph.D. in Geoinformatics** from the [Faculty of Geo-Information Science and Earth Observation (ITC)](https://www.itc.nl/), University of Twente, in 2024, where I worked on obesogenic environmental assessment. Before that, I earned a Master's degree in Ecology from the [Institute of Urban Environment, Chinese Academy of Sciences](http://english.iue.cas.cn/), and a Bachelor's degree in Geographical Science from [Fujian Normal University](http://www.fjnu.edu.cn/english/).
 
-I am particularly interested in connecting **multi-source geospatial observations with process-based environmental understanding**.
+My training started in **geographical sciences, GIS, and geospatial engineering**, and has steadily moved from urban and health geography toward environmental processes, remote sensing, and carbon cycling. What I care about most is connecting **multi-source geospatial observation with process-based environmental understanding** — and turning that into open, reusable tools.
 
-</td>
+**Education**
 
-<td valign="top" width="35%">
+- Ph.D. in Geoinformatics, University of Twente (ITC), the Netherlands — 2024
+- M.Sc. in Ecology, University of Chinese Academy of Sciences — 2019
+- B.Sc. in Geographical Science (National Talents Training Base), Fujian Normal University — 2016
 
-<div align="center">
-<img src="https://5b0988e595225.cdn.sohucs.com/images/20200114/ed41739e6ccb4576877c4b05895e5ba5.gif" width="100%" />
-</div>
-
-</td>
-</tr>
-</table>
+<br clear="right" />
 
 ---
 
-## 🚀 Research Themes
+## 🔬 Research Themes
 
-### 🏙️ Urban Environment & Health
+I work across six connected themes. Descriptions, data, and outputs live on my [project pages](https://gisersqdai.top/mycv/#projects).
 
-* Built environment and physical activity
-* Walkability and bikeability
-* Food environment and obesity
-* Street-level environmental exposure
-* Spatial lifecourse health
-
-### 🛰️ Earth Observation & GeoAI
-
-* Earth observatiohn
-* Street View imagery
-* Spatial Statistics
-* GeoAI
-
-### 🌱 Urban Cabron cycle
-
-* Soil organic carbon dynamics
-* Forest carbon cycle
-* Carbon dioxide mapping
+- **🫀 [Spatial Lifecourse Health](https://gisersqdai.top/mycv/project/spatial-lifecourse-health/)** — how environmental exposures accumulate across the life course to shape obesity, diabetes, and other chronic outcomes.
+- **🏙️ [Urban Visual Intelligence](https://gisersqdai.top/mycv/project/urban-visual-intelligence/)** — street view imagery, from coverage generation to GeoAI and LLM-based visual-semantic sensing of the built environment.
+- **🌫️ [Air Pollution Mapping](https://gisersqdai.top/mycv/project/air-pollution-map/)** — fusing multi-source data, machine learning, and spatial statistics into high-resolution exposure surfaces.
+- **🌳 [Urban Blue and Green Space](https://gisersqdai.top/mycv/project/urban-blue-and-green-space/)** — how the pattern of water and vegetation shapes exposure, stormwater behaviour, and urban flooding.
+- **🌱 [Urban Carbon Cycle](https://gisersqdai.top/mycv/project/urban-carbon-cycle/)** — urban CO₂ sources, soil and forest carbon dynamics, and carbon mapping with process models plus remote sensing.
+- **🗺️ [Spatial-Temporal GIS Theory](https://gisersqdai.top/mycv/project/spatial-temporal-gis-theory/) & [Virtual Geographical Environments](https://gisersqdai.top/mycv/project/virtual-geographical-environment/)** — spatial statistics, causal discovery, and 3D/virtual representations of geographic space.
 
 ---
 
-## 🛠️ Tools & Technologies
+## 📄 Publications
+
+My work has appeared in *ISPRS Journal of Photogrammetry and Remote Sensing*, *International Journal of Geographical Information Science*, *International Journal of Applied Earth Observation and Geoinformation*, *Habitat International*, *Applied Geography*, and *Trends in Ecology & Evolution*.
+
+[Full publication list →](https://gisersqdai.top/mycv/publication/)
+
+---
+
+## 🧩 Software I Develop & Maintain
+
+- <img src="https://raw.githubusercontent.com/GISerDaiShaoqing/D3LTool/master/d3ltool/resources/icon_512.png" width="20" height="20" align="middle" alt="" /> **[D3LTool](https://github.com/GISerDaiShaoqing/D3LTool)** · [website](http://gisersqdai.top/D3LTool/) · [releases](https://github.com/GISerDaiShaoqing/D3LTool/releases/latest) — a free bilingual desktop app, CLI, and MCP server for searching and downloading NASA MODIS, VIIRS, MERRA-2, and the GLASS archive, with resumable downloads and in-app time-series sampling. Maintained since 2018; `pip install d3ltool`.
+- <img src="https://raw.githubusercontent.com/GISerDaiShaoqing/glass.sqdaitools/main/man/figures/logo.png" width="20" height="20" align="middle" alt="" /> **[glass.sqdaitools](https://github.com/GISerDaiShaoqing/glass.sqdaitools)** · [website](https://gisersqdai.top/glass.sqdaitools/) — an R package covering the whole GLASS product lifecycle: a 133-variant registry, tile mapping, resumable download, and `terra`-based post-processing, plus a Shiny preview app.
+- 🤖 **[d3ltool-skill](https://github.com/GISerDaiShaoqing/d3ltool-skill)** — the agent skill that teaches AI assistants to route D3LTool's MCP tools correctly for satellite search, download, and point time-series sampling.
+- <img src="https://raw.githubusercontent.com/GISerDaiShaoqing/daiRH/main/man/figures/logo.svg" width="20" height="20" align="middle" alt="" /> **[daiRH](https://github.com/GISerDaiShaoqing/daiRH)** · [website](https://gisersqdai.top/daiRH/) — a conversational coding agent inside RStudio that reads and writes files, runs code, and reads documentation, on any OpenAI-compatible endpoint.
+- <img src="https://raw.githubusercontent.com/GISerDaiShaoqing/papers-notebook/master/app/assets/papernote.svg" width="20" height="20" align="middle" alt="" /> **[papers-notebook](https://github.com/GISerDaiShaoqing/papers-notebook)** — a desktop notebook for reading papers and keeping structured, searchable notes.
+- <img src="https://raw.githubusercontent.com/GISerDaiShaoqing/zotero_sdai_collector/main/electron-app/assets/icon.png" width="20" height="20" align="middle" alt="" /> **[zotero_sdai_collector](https://github.com/GISerDaiShaoqing/zotero_sdai_collector)** — a small app that files WeChat pushes and papers into Zotero automatically.
+- 📊 **[agent_usage_monitor](https://github.com/GISerDaiShaoqing/agent_usage_monitor)** — a lightweight monitor for the usage quotas of agent tools.
+
+I also maintain the open textbook **[Note of Applied Statistics with R](https://github.com/GISerDaiShaoqing/Note-of-Applied-Statistics-with-R)** (★40, also a [GitBook](http://gisersqdai.top/Note-of-Applied-Statistics-with-R-Book/)) and **[My Studies of Urban GIS](https://github.com/GISerDaiShaoqing/My-Studies-of-Urban-GIS)** (★20), and I contribute to **[GeoDa Center](https://github.com/GeoDaCenter)**, **[rgeoda](https://github.com/GeoDaCenter/rgeoda)**, and **libgeoda**.
+
+**Tech stack**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,r,linux,bash,git,docker,html,js,nodejs,pytorch" />
 </p>
 
-**Geospatial & Remote Sensing**
-
-`ArcGIS` · `QGIS` · `Google Earth Engine` · `GDAL` · `Rasterio` · `GeoPandas`
-
-**Data Science & Modeling**
-
-`Python` · `R` · `PyTorch` · `Random Forest` · `Machine Learning` · `Spatial Statistics`
-
-**Visualization & Design**
-
-`Matplotlib` · `D3.js` · `Tableau` · `Adobe Illustrator` · `Adobe InDesign`
-
-**Scientific Computing**
-
-`Linux` · `Bash` · `Docker` · `LaTeX`
-
----
-
-## 📚 Selected Research Projects
-
-### 🫀 Spatial Health & Obesogenic Environments
-
-Developing geospatial approaches to characterize the relationship between **urban environments, environmental exposures, physical activity, and obesity** using multi-source spatial data.
-
-**Methods:**
-`Street View Images` · `POI` · `GPS trajectories` · `Remote Sensing` · `Machine Learning` · `Spatial Analysis`
-
----
-
-
-### 🏙️ Urban Environment, Carbon & Sustainability
-
-Investigating **urban environmental dynamics and sustainability** through geospatial data, remote sensing, and spatial modeling, with a particular interest in how **urbanization, land cover, human activities, and environmental processes** interact across space and time.
-
-**Focus:**
-`Urban Carbon Cycle` · `Urban Environment` · `Remote Sensing` · `Land Cover` · `Urban Climate` · `Spatial Modeling` · `Sustainable Cities`
-
----
-
-
-## 🌍 Open Source & Geospatial Community
-
-I am interested in developing and contributing to open-source tools for **GIS, spatial statistics, geospatial data science, and environmental modeling**.
-
-Contributions and collaborations include work related to:
-
-* **GeoDa Center**
-* **rgeoda**
-* **libgeoda**
-* **AI 4D City**
-* **Sustainable Cities & Mobility**
+`ArcGIS` · `QGIS` · `Google Earth Engine` · `GDAL` · `Rasterio` · `GeoPandas` · `Shiny` · `terra` · `sf` · `PyTorch` · `Random Forest` · `Spatial Statistics` · `D3.js` · `Tableau` · `LaTeX` · `Adobe Illustrator`
 
 ---
 
@@ -153,17 +99,7 @@ Contributions and collaborations include work related to:
   <img src="./profile/top-langs.svg" height="170" />
 </p>
 
----
-
-## 🌐 Find Me
-
-| Platform             | Link                                                                |
-| -------------------- | ------------------------------------------------------------------- |
-| 🌐 Personal Homepage | [gisersqdai.top](https://gisersqdai.top/mycv/)                      |
-| 💻 GitHub            | [GISerDaiShaoqing](https://github.com/GISerDaiShaoqing)             |
-| 🔗 LinkedIn          | [Shaoqing Dai](https://www.linkedin.com/in/shaoqing-dai-2ab7b6182/) |
-| 𝕏 X / Twitter       | [@DaiShaoqing](https://twitter.com/DaiShaoqing)                     |
-| 📧 Email             | [dsq1993qingge@163.com](mailto:dsq1993qingge@163.com)               |
+<p align="center"><sub>For a while I tracked my own GitHub rank — it briefly touched the top 1000. <a href="https://gisersqdai.top/github_ranking/">The curve is here →</a></sub></p>
 
 ---
 
@@ -172,5 +108,5 @@ Contributions and collaborations include work related to:
 </p>
 
 <p align="center">
-  <i>Exploring places, environments, and health through geospatial data.</i>
+  <i>Exploring how places and environments get under the skin.</i>
 </p>
