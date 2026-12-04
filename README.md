@@ -1,5 +1,7 @@
 # Hi, I'm Shaoqing Dai (戴劭勍)
 
+<img align="right" width="220" src="https://5b0988e595225.cdn.sohucs.com/images/20200114/ed41739e6ccb4576877c4b05895e5ba5.gif" />
+
 **Health Geography · Earth Observation · Urban Visual Intelligence · GeoAI**
 
 Postdoctoral Researcher at the [School of Resource and Environmental Sciences, Wuhan University](https://sres.whu.edu.cn/) · Fellow of the International Institute of Spatial Lifecourse Health (ISLE) · Visiting Scholar at [AI 4D City Lab, HKUST (Guangzhou)](http://ai4dcity.com/)
@@ -27,19 +29,99 @@ Postdoctoral Researcher at the [School of Resource and Environmental Sciences, W
 
 📬 [shaoqing.dai@outlook.com](mailto:shaoqing.dai@outlook.com) · [dsq1993qingge@163.com](mailto:dsq1993qingge@163.com)
 
+<br clear="right" />
+
 ---
 
 ## 👤 About Me
 
-<img align="right" width="32%" src="https://5b0988e595225.cdn.sohucs.com/images/20200114/ed41739e6ccb4576877c4b05895e5ba5.gif" />
-
-I am a postdoctoral researcher in geography at **Wuhan University**. My research develops geospatial methods and computational approaches to understand how **places, environments, and environmental processes shape human and ecosystem health**.
+My research develops geospatial methods and computational approaches to understand how **places, environments, and environmental processes shape human and ecosystem health**.
 
 I received my **Ph.D. in Geoinformatics** from the [Faculty of Geo-Information Science and Earth Observation (ITC)](https://www.itc.nl/), University of Twente, in 2024, where I worked on obesogenic environmental assessment. Before that, I earned a Master's degree in Ecology from the [Institute of Urban Environment, Chinese Academy of Sciences](http://english.iue.cas.cn/) in 2019, and a Bachelor's degree in Geographical Science (National Talents Training Base) from [Fujian Normal University](http://www.fjnu.edu.cn/english/) in 2016.
 
 My training started in **geographical sciences, GIS, and geospatial engineering**, and has steadily moved from urban and health geography toward environmental processes, remote sensing, and carbon cycling. What I care about most is connecting **multi-source geospatial observation with process-based environmental understanding** — and turning that into open, reusable tools.
 
-<br clear="right" />
+---
+
+## 🧩 Software & Projects
+
+<table width="100%">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/GISerDaiShaoqing/glass.sqdaitools"><img src="./profile/social/glass-sqdaitools.webp" width="100%" alt="glass.sqdaitools — R toolkit for the GLASS product lifecycle" /></a><br />
+      <a href="https://github.com/GISerDaiShaoqing/glass.sqdaitools">GitHub</a> · <a href="https://gisersqdai.top/glass.sqdaitools/">Website</a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/GISerDaiShaoqing/daiRH"><img src="./profile/social/dairh.webp" width="100%" alt="daiRH — a conversational coding agent inside RStudio" /></a><br />
+      <a href="https://github.com/GISerDaiShaoqing/daiRH">GitHub</a> · <a href="https://gisersqdai.top/daiRH/">Website</a>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/GISerDaiShaoqing/D3LTool"><img src="https://raw.githubusercontent.com/GISerDaiShaoqing/D3LTool/master/d3ltool/resources/icon_512.png" width="72" alt="D3LTool" /></a><br />
+      <b>D3LTool</b><br />
+      <sub>Python · desktop app + MCP server</sub><br />
+      Search, download, and plot NASA MODIS / VIIRS / MERRA-2 and GLASS data.<br />
+      <a href="https://github.com/GISerDaiShaoqing/D3LTool">GitHub</a> · <a href="http://gisersqdai.top/D3LTool/">Website</a> · <a href="https://github.com/GISerDaiShaoqing/D3LTool/releases/latest">Releases</a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/GISerDaiShaoqing/d3ltool-skill"><img src="./profile/icons/d3ltool-skill.png" width="72" alt="d3ltool-skill" /></a><br />
+      <b>d3ltool-skill</b><br />
+      <sub>Agent skill</sub><br />
+      Teaches AI assistants to route D3LTool's MCP tools correctly.<br />
+      <a href="https://github.com/GISerDaiShaoqing/d3ltool-skill">GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/GISerDaiShaoqing/papers-notebook"><img src="https://raw.githubusercontent.com/GISerDaiShaoqing/papers-notebook/master/app/assets/papernote.svg" width="72" alt="papers-notebook" /></a><br />
+      <b>papers-notebook</b><br />
+      <sub>Python app</sub><br />
+      A desktop notebook for reading papers and keeping structured notes.<br />
+      <a href="https://github.com/GISerDaiShaoqing/papers-notebook">GitHub</a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/GISerDaiShaoqing/zotero_sdai_collector"><img src="https://raw.githubusercontent.com/GISerDaiShaoqing/zotero_sdai_collector/main/electron-app/assets/icon.png" width="72" alt="zotero_sdai_collector" /></a><br />
+      <b>zotero_sdai_collector</b><br />
+      <sub>JavaScript app</sub><br />
+      Files WeChat pushes and papers into Zotero automatically.<br />
+      <a href="https://github.com/GISerDaiShaoqing/zotero_sdai_collector">GitHub</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/GISerDaiShaoqing/agent_usage_monitor"><img src="./profile/icons/agent-usage-monitor.png" width="72" alt="agent_usage_monitor" /></a><br />
+      <b>agent_usage_monitor</b><br />
+      <sub>Python tool</sub><br />
+      Monitors the usage quotas of agent tools.<br />
+      <a href="https://github.com/GISerDaiShaoqing/agent_usage_monitor">GitHub</a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br /><br />
+      <b>More on GitHub</b><br />
+      <sub>notes, courses, slides &amp; templates</sub><br />
+      <a href="https://github.com/GISerDaiShaoqing?tab=repositories">Browse all repositories →</a>
+    </td>
+  </tr>
+</table>
+
+### 📚 Open textbook & study notes
+
+- **[Note of Applied Statistics with R](https://github.com/GISerDaiShaoqing/Note-of-Applied-Statistics-with-R)** (★40) — an open, Chinese-language statistics textbook that grew out of my teaching, also published as a [GitBook](http://gisersqdai.top/Note-of-Applied-Statistics-with-R-Book/).
+- **[My Studies of Urban GIS](https://github.com/GISerDaiShaoqing/My-Studies-of-Urban-GIS)** (★20) — reproducible studies on urban form, GIS methods, and spatial data.
+
+I also contribute to **[GeoDa Center](https://github.com/GeoDaCenter)**, **[rgeoda](https://github.com/GeoDaCenter/rgeoda)**, and **libgeoda**.
+
+**Tech stack**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,r,linux,bash,git,docker,html,js,nodejs,pytorch" />
+</p>
+
+`ArcGIS` · `QGIS` · `Google Earth Engine` · `GDAL` · `Rasterio` · `GeoPandas` · `Shiny` · `terra` · `sf` · `PyTorch` · `Random Forest` · `Spatial Statistics` · `D3.js` · `Tableau` · `LaTeX` · `Adobe Illustrator`
 
 ---
 
@@ -61,28 +143,6 @@ I work across six connected themes. Descriptions, data, and outputs live on my [
 My work has appeared in *ISPRS Journal of Photogrammetry and Remote Sensing*, *International Journal of Geographical Information Science*, *International Journal of Applied Earth Observation and Geoinformation*, *Habitat International*, *Applied Geography*, and *Trends in Ecology & Evolution*.
 
 [Full publication list →](https://gisersqdai.top/mycv/publication/)
-
----
-
-## 🧩 Software I Develop & Maintain
-
-- <img src="https://raw.githubusercontent.com/GISerDaiShaoqing/D3LTool/master/d3ltool/resources/icon_512.png" width="20" height="20" align="middle" alt="" /> **[D3LTool](https://github.com/GISerDaiShaoqing/D3LTool)** · [website](http://gisersqdai.top/D3LTool/) · [releases](https://github.com/GISerDaiShaoqing/D3LTool/releases/latest) — a free bilingual desktop app, CLI, and MCP server for searching and downloading NASA MODIS, VIIRS, MERRA-2, and the GLASS archive, with resumable downloads and in-app time-series sampling. Maintained since 2018; `pip install d3ltool`.
-- <img src="https://raw.githubusercontent.com/GISerDaiShaoqing/glass.sqdaitools/main/man/figures/logo.png" width="20" height="20" align="middle" alt="" /> **[glass.sqdaitools](https://github.com/GISerDaiShaoqing/glass.sqdaitools)** · [website](https://gisersqdai.top/glass.sqdaitools/) — an R package covering the whole GLASS product lifecycle: a 133-variant registry, tile mapping, resumable download, and `terra`-based post-processing, plus a Shiny preview app.
-- 🤖 **[d3ltool-skill](https://github.com/GISerDaiShaoqing/d3ltool-skill)** — the agent skill that teaches AI assistants to route D3LTool's MCP tools correctly for satellite search, download, and point time-series sampling.
-- <img src="https://raw.githubusercontent.com/GISerDaiShaoqing/daiRH/main/man/figures/logo.svg" width="20" height="20" align="middle" alt="" /> **[daiRH](https://github.com/GISerDaiShaoqing/daiRH)** · [website](https://gisersqdai.top/daiRH/) — a conversational coding agent inside RStudio that reads and writes files, runs code, and reads documentation, on any OpenAI-compatible endpoint.
-- <img src="https://raw.githubusercontent.com/GISerDaiShaoqing/papers-notebook/master/app/assets/papernote.svg" width="20" height="20" align="middle" alt="" /> **[papers-notebook](https://github.com/GISerDaiShaoqing/papers-notebook)** — a desktop notebook for reading papers and keeping structured, searchable notes.
-- <img src="https://raw.githubusercontent.com/GISerDaiShaoqing/zotero_sdai_collector/main/electron-app/assets/icon.png" width="20" height="20" align="middle" alt="" /> **[zotero_sdai_collector](https://github.com/GISerDaiShaoqing/zotero_sdai_collector)** — a small app that files WeChat pushes and papers into Zotero automatically.
-- 📊 **[agent_usage_monitor](https://github.com/GISerDaiShaoqing/agent_usage_monitor)** — a lightweight monitor for the usage quotas of agent tools.
-
-I also maintain the open textbook **[Note of Applied Statistics with R](https://github.com/GISerDaiShaoqing/Note-of-Applied-Statistics-with-R)** (★40, also a [GitBook](http://gisersqdai.top/Note-of-Applied-Statistics-with-R-Book/)) and **[My Studies of Urban GIS](https://github.com/GISerDaiShaoqing/My-Studies-of-Urban-GIS)** (★20), and I contribute to **[GeoDa Center](https://github.com/GeoDaCenter)**, **[rgeoda](https://github.com/GeoDaCenter/rgeoda)**, and **libgeoda**.
-
-**Tech stack**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,r,linux,bash,git,docker,html,js,nodejs,pytorch" />
-</p>
-
-`ArcGIS` · `QGIS` · `Google Earth Engine` · `GDAL` · `Rasterio` · `GeoPandas` · `Shiny` · `terra` · `sf` · `PyTorch` · `Random Forest` · `Spatial Statistics` · `D3.js` · `Tableau` · `LaTeX` · `Adobe Illustrator`
 
 ---
 
