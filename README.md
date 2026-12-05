@@ -48,27 +48,12 @@ My training started in **geographical sciences, GIS, and geospatial engineering*
 <table width="100%">
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/GISerDaiShaoqing/glass.sqdaitools"><img src="./profile/social/glass-sqdaitools.webp" width="100%" alt="glass.sqdaitools — R toolkit for the GLASS product lifecycle" /></a><br />
-      <a href="https://github.com/GISerDaiShaoqing/glass.sqdaitools">GitHub</a> · <a href="https://gisersqdai.top/glass.sqdaitools/">Website</a>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/GISerDaiShaoqing/daiRH"><img src="./profile/social/dairh.webp" width="100%" alt="daiRH — a conversational coding agent inside RStudio" /></a><br />
-      <a href="https://github.com/GISerDaiShaoqing/daiRH">GitHub</a> · <a href="https://gisersqdai.top/daiRH/">Website</a>
-    </td>
-  </tr>
-</table>
-
-<table width="100%">
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/GISerDaiShaoqing/D3LTool"><img src="https://raw.githubusercontent.com/GISerDaiShaoqing/D3LTool/master/d3ltool/resources/icon_512.png" width="72" alt="D3LTool" /></a><br />
-      <b>D3LTool</b><br />
-      <sub>Python · desktop app + MCP server</sub><br />
-      Search, download, and plot NASA MODIS / VIIRS / MERRA-2 and GLASS data.<br />
+      <a href="https://github.com/GISerDaiShaoqing/D3LTool"><img src="./profile/social/d3ltool.webp" width="100%" alt="D3LTool — search, download, and plot NASA MODIS / VIIRS / MERRA-2 and GLASS data in one window" /></a><br />
       <a href="https://github.com/GISerDaiShaoqing/D3LTool">GitHub</a> · <a href="http://gisersqdai.top/D3LTool/">Website</a> · <a href="https://github.com/GISerDaiShaoqing/D3LTool/releases/latest">Releases</a>
     </td>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/GISerDaiShaoqing/d3ltool-skill"><img src="./profile/icons/d3ltool-skill.png" width="72" alt="d3ltool-skill" /></a><br />
+      <br />
+      <a href="https://github.com/GISerDaiShaoqing/d3ltool-skill"><img src="./profile/icons/d3ltool-skill.png" width="96" alt="d3ltool-skill" /></a><br />
       <b>d3ltool-skill</b><br />
       <sub>Agent skill</sub><br />
       Teaches AI assistants to route D3LTool's MCP tools correctly.<br />
@@ -77,12 +62,29 @@ My training started in **geographical sciences, GIS, and geospatial engineering*
   </tr>
   <tr>
     <td align="center" valign="top" width="50%">
+      <a href="https://github.com/GISerDaiShaoqing/glass.sqdaitools"><img src="./profile/social/glass-sqdaitools.webp" width="100%" alt="glass.sqdaitools — R toolkit for the GLASS product lifecycle" /></a><br />
+      <a href="https://github.com/GISerDaiShaoqing/glass.sqdaitools">GitHub</a> · <a href="https://gisersqdai.top/glass.sqdaitools/">Website</a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/GISerDaiShaoqing/daiRH"><img src="./profile/social/dairh.webp" width="100%" alt="daiRH — a conversational coding agent inside RStudio" /></a><br />
+      <a href="https://github.com/GISerDaiShaoqing/daiRH">GitHub</a> · <a href="https://gisersqdai.top/daiRH/">Website</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://github.com/GISerDaiShaoqing/agent_usage_monitor"><img src="./profile/social/agent-usage-monitor.webp" width="100%" alt="DaiPulse — usage-quota monitor for AI coding agents" /></a><br />
+      <b>DaiPulse</b> · <a href="https://github.com/GISerDaiShaoqing/agent_usage_monitor">GitHub</a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br /><br />
       <a href="https://github.com/GISerDaiShaoqing/papers-notebook"><img src="https://raw.githubusercontent.com/GISerDaiShaoqing/papers-notebook/master/app/assets/papernote.svg" width="72" alt="papers-notebook" /></a><br />
       <b>papers-notebook</b><br />
       <sub>Python app</sub><br />
       A desktop notebook for reading papers and keeping structured notes.<br />
       <a href="https://github.com/GISerDaiShaoqing/papers-notebook">GitHub</a>
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="50%">
       <a href="https://github.com/GISerDaiShaoqing/zotero_sdai_collector"><img src="https://raw.githubusercontent.com/GISerDaiShaoqing/zotero_sdai_collector/main/electron-app/assets/icon.png" width="72" alt="zotero_sdai_collector" /></a><br />
       <b>zotero_sdai_collector</b><br />
@@ -90,17 +92,8 @@ My training started in **geographical sciences, GIS, and geospatial engineering*
       Files WeChat pushes and papers into Zotero automatically.<br />
       <a href="https://github.com/GISerDaiShaoqing/zotero_sdai_collector">GitHub</a>
     </td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/GISerDaiShaoqing/agent_usage_monitor"><img src="./profile/icons/agent-usage-monitor.png" width="72" alt="agent_usage_monitor" /></a><br />
-      <b>agent_usage_monitor</b><br />
-      <sub>Python tool</sub><br />
-      Monitors the usage quotas of agent tools.<br />
-      <a href="https://github.com/GISerDaiShaoqing/agent_usage_monitor">GitHub</a>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <br /><br />
+      <br />
       <b>More on GitHub</b><br />
       <sub>notes, courses, slides &amp; templates</sub><br />
       <a href="https://github.com/GISerDaiShaoqing?tab=repositories">Browse all repositories →</a>
