@@ -34,8 +34,9 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          # HTML is mostly generated pages and notebooks, so it is hidden to keep R/Python visible.
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&hide=html,css,scss&disable_animations=true
+          # HTML/CSS/SCSS are mostly generated pages and notebooks, and the rest are <0.2% noise,
+          # so both are hidden to keep the four languages that actually say something.
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=4&hide_border=true&hide=html,css,scss,batchfile,shell,powershell,ejs&disable_animations=true
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 

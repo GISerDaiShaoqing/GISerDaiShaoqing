@@ -106,7 +106,15 @@ My training started in **geographical sciences, GIS, and geospatial engineering*
 - **[Note of Applied Statistics with R](https://github.com/GISerDaiShaoqing/Note-of-Applied-Statistics-with-R)** (★40) — an open, Chinese-language statistics textbook that grew out of my teaching, also published as a [GitBook](http://gisersqdai.top/Note-of-Applied-Statistics-with-R-Book/).
 - **[My Studies of Urban GIS](https://github.com/GISerDaiShaoqing/My-Studies-of-Urban-GIS)** (★20) — reproducible studies on urban form, GIS methods, and spatial data.
 
-I also contribute to **[GeoDa Center](https://github.com/GeoDaCenter)**, **[rgeoda](https://github.com/GeoDaCenter/rgeoda)**, and **libgeoda**.
+**Organizations**
+
+<p align="left">
+  <a href="https://github.com/GeoDaCenter"><img src="https://avatars.githubusercontent.com/u/16259639?s=48" height="22" valign="middle" alt="GeoDa Center" />&nbsp;GeoDa Center</a> &nbsp;·&nbsp;
+  <a href="https://github.com/rgeoda"><img src="https://avatars.githubusercontent.com/u/55760908?s=48" height="22" valign="middle" alt="rgeoda" />&nbsp;rgeoda</a> &nbsp;·&nbsp;
+  <a href="https://github.com/libgeoda"><img src="https://avatars.githubusercontent.com/u/55763928?s=48" height="22" valign="middle" alt="libgeoda" />&nbsp;libgeoda</a> &nbsp;·&nbsp;
+  <a href="https://github.com/GIS-Info"><img src="https://avatars.githubusercontent.com/u/67033879?s=48" height="22" valign="middle" alt="GIS-Info" />&nbsp;GIS-Info</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ai4city-hkust"><img src="https://avatars.githubusercontent.com/u/164599679?s=48" height="22" valign="middle" alt="AI 4D City Lab" />&nbsp;AI 4D City Lab</a>
+</p>
 
 **Tech stack**
 
@@ -144,6 +152,12 @@ My work has appeared in *ISPRS Journal of Photogrammetry and Remote Sensing*, *I
 <p align="center">
   <img src="./profile/stats.svg" height="170" />
   <img src="./profile/top-langs.svg" height="170" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/GISerDaiShaoqing?achievement=starstruck&amp;tab=achievements"><img src="./profile/badges/starstruck.webp" height="56" alt="Achievement: Starstruck" /></a>
+  <a href="https://github.com/GISerDaiShaoqing?achievement=pull-shark&amp;tab=achievements"><img src="./profile/badges/pull-shark.webp" height="56" alt="Achievement: Pull Shark" /></a>
+  <a href="https://github.com/GISerDaiShaoqing?achievement=arctic-code-vault-contributor&amp;tab=achievements"><img src="./profile/badges/arctic-code-vault-contributor.webp" height="56" alt="Achievement: Arctic Code Vault Contributor" /></a>
 </p>
 
 <p align="center"><sub>For a while I tracked my own GitHub rank — it briefly touched the top 1000. <a href="https://gisersqdai.top/github_ranking/">The curve is here →</a></sub></p>
