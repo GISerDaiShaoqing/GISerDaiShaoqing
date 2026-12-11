@@ -66,7 +66,7 @@ My training started in **geographical sciences, GIS, and geospatial engineering*
       <a href="https://github.com/GISerDaiShaoqing/glass.sqdaitools">GitHub</a> · <a href="https://gisersqdai.top/glass.sqdaitools/">Website</a>
     </td>
     <td align="center" valign="top" width="50%">
-      <a href="https://github.com/GISerDaiShaoqing/daiRH"><img src="./profile/social/dairh.webp" width="100%" alt="daiRH — a conversational coding agent inside RStudio" /></a><br />
+      <a href="https://github.com/GISerDaiShaoqing/daiRH"><img src="./profile/social/dairh.webp" width="100%" alt="daiRH — an R agent harness inside RStudio" /></a><br />
       <a href="https://github.com/GISerDaiShaoqing/daiRH">GitHub</a> · <a href="https://gisersqdai.top/daiRH/">Website</a>
     </td>
   </tr>
